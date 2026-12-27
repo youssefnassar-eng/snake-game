@@ -1,58 +1,25 @@
-# Snake — Arcade Edition
+# Youssef — Developer Portfolio
 
-A responsive, browser-based Snake game built with **HTML, CSS, and vanilla JavaScript**. No frameworks, build tools, or external dependencies.
+Computer Science student focused on Python, Data Analysis, Machine Learning, Deep Learning, SQL and web development.
 
-## Play
+## Featured work
 
-Open **[index.html](./index.html)** in any modern browser, or enable GitHub Pages for this repository and publish from the `main` branch / root folder.
+| Project | What it demonstrates | Stack |
+|---|---|---|
+| [Data Analysis](projects/data-analysis/README.md) | Exploratory analysis, cleaning, statistics and visualizations | Python, pandas, matplotlib |
+| [Machine Learning](projects/machine-learning/README.md) | Reproducible classification pipeline and model evaluation | Python, scikit-learn |
+| [Deep Learning](projects/deep-learning/README.md) | Neural network image classification on MNIST | Python, TensorFlow / Keras |
+| [SQL Database](projects/sql-database/README.md) | Relational schema, joins, aggregation and reporting queries | SQL |
+| [Snake Game](index.html) | Responsive browser game | HTML, CSS, JavaScript |
 
-## Features
+## Run a Python project
 
-- Responsive layout for desktop and mobile.
-- Keyboard controls: Arrow keys or WASD.
-- Touch-friendly on-screen direction pad.
-- Pause and restart controls.
-- Score, personal best (saved in local storage), and progressive speed.
-- Collision detection, food spawning, and clean game-over state.
-- Accessible labels and visible keyboard focus.
+Each Python project has its own `requirements.txt` and instructions in its folder. Use Python 3.10+ and a virtual environment.
 
-## Controls
+## About
 
-| Action | Keys |
-| --- | --- |
-| Move | Arrow keys or W / A / S / D |
-| Pause / Resume | Space |
-| Mobile | On-screen direction buttons |
+I am building practical projects while studying Mathematics and Computer Science. This repository is a learning portfolio: project descriptions distinguish implemented functionality from possible future improvements.
 
-## Run locally
+## Contact
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/youssefnassar-eng/snake-game.git
-   ```
-2. Open `index.html` in your browser.
-
-No installation required.
-
-## Tech stack
-
-- **HTML5** — semantic game structure and canvas.
-- **CSS3** — responsive layout and visual design.
-- **JavaScript (ES6+)** — game loop, controls, collision logic, scoring, and local storage.
-
-## Project structure
-
-```
-snake-game/
-├── index.html
-└── README.md
-```
-
-## Author
-
-**Youssef Nassar**  
-GitHub: [@youssefnassar-eng](https://github.com/youssefnassar-eng)
-
----
-
-This project is part of my hands-on practice in frontend development and JavaScript fundamentals.
+- GitHub: https://github.com/youssefnassar-eng
