@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".55" stop-color="#101d35"/><stop offset="1" stop-color="#182a46"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8ba6c8" stroke-opacity=".11" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/><rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="1000" cy="30" r="220" fill="#2563eb" opacity=".10"/><circle cx="1080" cy="330" r="190" fill="#8b5cf6" opacity=".12"/>
+<path d="M760 0L520 360M900 0L660 360M1040 0L800 360" stroke="#9bb8df" stroke-opacity=".08" stroke-width="2"/>
+<g transform="translate(80 78)">
+ <rect x="0" y="0" width="6" height="170" rx="3" fill="url(#accent)"/>
+ <text x="32" y="30" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">COMPUTER SCIENCE • AI • SOFTWARE</text>
+ <text x="30" y="105" fill="#f8fafc" font-family="Arial,sans-serif" font-size="66" font-weight="700">Youssef</text>
+ <text x="34" y="145" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="23">Building practical things with code.</text>
+ <text x="34" y="195" fill="#94a3b8" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">PYTHON  /  MACHINE LEARNING  /  BACKEND</text>
+</g>
+<g transform="translate(875 92)" filter="url(#glow)" fill="none" stroke="url(#accent)" stroke-width="3">
+ <rect x="0" y="0" width="170" height="135" rx="18" opacity=".8"/>
+ <path d="M38 45L15 68L38 91M132 45L155 68L132 91M96 34L73 102" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="85" cy="68" r="106" stroke-opacity=".16" stroke-dasharray="7 12"/>
+</g>
+<text x="875" y="270" fill="#94a3b8" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">LEARN • BUILD • IMPROVE</text>
+</svg>
